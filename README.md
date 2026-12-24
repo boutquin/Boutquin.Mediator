@@ -22,7 +22,7 @@ Every request returns a `Boutquin.Domain` `Result` or `Result<T>`. Expected fail
 
 ## Supported target frameworks
 
-Every package targets both `net10.0` and `net11.0`. Both targets depend on the `Microsoft.Extensions.*` 11.0.0 packages, which support .NET 10. To build, use the .NET 11 SDK that `global.json` selects. To run the full test suite, install both the .NET 10 and .NET 11 runtimes.
+Every package targets both `net10.0` and `net11.0`. Both targets depend on the `Microsoft.Extensions.*` 11.0.1 packages, which support .NET 10. To build, use the .NET 11 SDK that `global.json` selects. To run the full test suite, install both the .NET 10 and .NET 11 runtimes.
 
 ## Features
 
@@ -40,16 +40,16 @@ Every package targets both `net10.0` and `net11.0`. Both targets depend on the `
 Install the mediator and the contracts your handlers implement:
 
 ```bash
-dotnet add package Boutquin.Mediator --version 1.0.0
-dotnet add package Boutquin.Mediator.Abstractions --version 1.0.0
+dotnet add package Boutquin.Mediator --version 1.1.0
+dotnet add package Boutquin.Mediator.Abstractions --version 1.1.0
 ```
 
 Add a behavior package for each pipeline concern you use:
 
 ```bash
-dotnet add package Boutquin.Mediator.Authorization --version 1.0.0
-dotnet add package Boutquin.Mediator.Caching --version 1.0.0
-dotnet add package Boutquin.Mediator.Reliability --version 1.0.0
+dotnet add package Boutquin.Mediator.Authorization --version 1.1.0
+dotnet add package Boutquin.Mediator.Caching --version 1.1.0
+dotnet add package Boutquin.Mediator.Reliability --version 1.1.0
 ```
 
 All Boutquin.Mediator packages depend on each other at the same exact version, so install them at one version.

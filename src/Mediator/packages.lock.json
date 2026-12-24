@@ -104,15 +104,15 @@
       "boutquin.mediator.abstractions": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1, 1.0.1]",
+          "Boutquin.Domain": "[1.1.0, 1.1.0]",
           "Microsoft.Extensions.Logging.Abstractions": "[11.0.1, )"
         }
       },
       "Boutquin.Domain": {
         "type": "CentralTransitive",
-        "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "requested": "[1.1.0, 1.1.0]",
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Microsoft.Extensions.DependencyModel": {
         "type": "CentralTransitive",
@@ -191,14 +191,14 @@
       "boutquin.mediator.abstractions": {
         "type": "Project",
         "dependencies": {
-          "Boutquin.Domain": "[1.0.1, 1.0.1]"
+          "Boutquin.Domain": "[1.1.0, 1.1.0]"
         }
       },
       "Boutquin.Domain": {
         "type": "CentralTransitive",
-        "requested": "[1.0.1, 1.0.1]",
-        "resolved": "1.0.1",
-        "contentHash": "tT7PhmUGA3ziZCFX/6TafzJANtg1gP6V/HV+Dt6M6s1+8+NKYQHbIXQgbg8mpnXJCaIr7X+yy2Pa63SCqrb2Yw=="
+        "requested": "[1.1.0, 1.1.0]",
+        "resolved": "1.1.0",
+        "contentHash": "pEPPEFAKXV75+wob8yhIDV3uNyCUdK83qe5TbKxq+ki0h4A3gugNyC3Q6shKiyY+QfTxebtPwNfgJmyUZVUaqA=="
       },
       "Microsoft.Extensions.DependencyModel": {
         "type": "CentralTransitive",

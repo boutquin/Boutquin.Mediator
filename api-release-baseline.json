@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "packages": {
     "Boutquin.Abstractions": "ea571c8ea9c447a4d9d249df4259c703e877eeb27c93a1070385e26b4ee298df",
     "Boutquin.Mediator": "6252e4b9edb005a2fb3ec930a03826e233953a9ca7b13b32ff6ed1558d8ae5fc",

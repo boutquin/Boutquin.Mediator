@@ -7,10 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] — 2026-12-24
+
+No public API or behaviour changes. .NET 10 and .NET 11 both stay supported.
+
 ### Security
 
-- Update the Microsoft.Extensions packages to 11.0.1. They bring in `System.Text.Json` 11.0.1 instead of 11.0.0, which has two
-  known high-severity vulnerabilities (GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89). No API or behaviour changes.
+- `System.Text.Json` is now 11.0.1 instead of 11.0.0, which has two known high-severity vulnerabilities
+  (GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89).
+
+### Changed
+
+- Depend on `Boutquin.Domain` at exactly 1.1.0 instead of 1.0.1, the version that `Boutquin.Storage` 2.1.0 also requires.
+- Update the Microsoft.Extensions packages to 11.0.1 and SourceLink to 11.0.101, and refresh the test tooling.
 
 ## [1.0.0] — 2026-11-14
 

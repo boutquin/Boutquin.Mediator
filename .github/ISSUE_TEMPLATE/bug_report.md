@@ -27,7 +27,7 @@ What actually happened. Include error messages or stack traces if applicable.
 ## Environment
 
 - OS: [e.g., Windows 11, macOS 15, Ubuntu 24.04]
-- .NET version: [e.g., .NET 10.0]
+- .NET version: [e.g., .NET 11.0]
 - Package: [Boutquin.Mediator | Boutquin.Mediator.Abstractions | Boutquin.Mediator.Authorization | Boutquin.Mediator.Caching | Boutquin.Mediator.Reliability]
 - Package version: [e.g., 0.1.0-beta]
 

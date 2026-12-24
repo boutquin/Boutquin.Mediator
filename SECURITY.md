@@ -2,11 +2,12 @@
 
 ## Supported Versions
 
-Version 1.0.x is the first release line.
+Version 1.1.x is the current release line. It replaces 1.0.x, which brings in a vulnerable version of `System.Text.Json`.
 
 | Version | Status |
 |---------|--------|
-| 1.0.x   | Supported |
+| 1.1.x   | Supported |
+| 1.0.x   | Upgrade to 1.1.x |
 | < 1.0   | Not released; unsupported |
 
 ## Reporting a Vulnerability
