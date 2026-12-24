@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Update the Microsoft.Extensions packages to 11.0.1. They bring in `System.Text.Json` 11.0.1 instead of 11.0.0, which has two
+  known high-severity vulnerabilities (GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89). No API or behaviour changes.
+
 ## [1.0.0] — 2026-11-14
 
 > The first public release of all seven packages. It establishes the stable public API baseline;
