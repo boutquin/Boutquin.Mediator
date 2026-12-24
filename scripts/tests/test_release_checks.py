@@ -64,8 +64,8 @@ class ApiBaselineTests(unittest.TestCase):
         project = root / 'src' / 'Lib'
         project.mkdir(parents=True)
         (project / 'Boutquin.Lib.csproj').write_text('<Project />')
-        (project / 'PublicAPI.Shipped.txt').write_text('#nullable enable\nBoutquin.Lib.Thing\n')
-        (project / 'PublicAPI.Unshipped.txt').write_text(unshipped)
+        (project / 'PublicAPI.Shipped.txt').write_text('#nullable enable\nBoutquin.Lib.Thing\n', newline='\n')
+        (project / 'PublicAPI.Unshipped.txt').write_text(unshipped, newline='\n')
         api.write(root, '1.0.0')
         return project
 
@@ -77,7 +77,7 @@ class ApiBaselineTests(unittest.TestCase):
     def test_changed_shipped_surface_fails(self):
         with tempfile.TemporaryDirectory() as directory:
             project = self.make(Path(directory))
-            (project / 'PublicAPI.Shipped.txt').write_text('#nullable enable\n')
+            (project / 'PublicAPI.Shipped.txt').write_text('#nullable enable\n', newline='\n')
             with self.assertRaises(ValueError):
                 api.check(Path(directory))
 
@@ -95,7 +95,7 @@ class ApiBaselineTests(unittest.TestCase):
             other = root / 'src' / 'Other'
             other.mkdir()
             (other / 'Boutquin.Other.csproj').write_text('<Project />')
-            (other / 'PublicAPI.Shipped.txt').write_text('#nullable enable\n')
+            (other / 'PublicAPI.Shipped.txt').write_text('#nullable enable\n', newline='\n')
             with self.assertRaises(ValueError):
                 api.check(root)
 

@@ -36,7 +36,7 @@
 
   <!-- Shipping src/ enforces CS1591 (full public-API XML-doc coverage); test projects keep it
        deferred — tests do not ship documentation. CS1573 is enforced everywhere. -->
-  <PropertyGroup Condition="$([System.String]::Copy('$(MSBuildProjectDirectory)').Contains('/tests/'))">
+  <PropertyGroup Condition="$(MSBuildProjectDirectory.Replace('\', '/').Contains('/tests/'))">
     <NoWarn>$(NoWarn);CS1591</NoWarn>
   </PropertyGroup>
 

@@ -17,10 +17,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Free here, because this repository is public.
+  three-systems:
+    name: Linux, macOS and Windows
+    if: github.repository == 'boutquin/Boutquin.Mediator'
+    uses: ./.github/workflows/pr-verify.yml
+    with:
+      ref: ${{ github.sha }}
+      systems: all
+
   qualify:
     name: Qualify ${{ github.ref_name }}
     if: github.repository == 'boutquin/Boutquin.Mediator'
+    needs: three-systems
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write # create the GitHub Release that holds the frozen archives
     env:
